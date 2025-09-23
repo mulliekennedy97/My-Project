@@ -1,2 +1,2 @@
 # My-Project
-My first project
+My first project Kennedy Muli
